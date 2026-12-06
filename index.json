@@ -4,9 +4,9 @@
     {
       "id": "multi.everiaclub",
       "name": "Everia.club",
-      "version": 1,
-      "iconURL": "icons/multi.everiaclub-v1.png",
-      "downloadURL": "sources/multi.everiaclub-v1.aix",
+      "version": 2,
+      "iconURL": "icons/multi.everiaclub-v2.png",
+      "downloadURL": "sources/multi.everiaclub-v2.aix",
       "languages": [
         "multi"
       ],
