@@ -1,5 +1,5 @@
 {
-  "name": "Everia.club",
+  "name": "My Sources",
   "sources": [
     {
       "id": "multi.everiaclub",
@@ -12,6 +12,19 @@
       ],
       "contentRating": 2,
       "baseURL": "https://everia.club",
+      "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "zh.avno1tw",
+      "name": "AVNO1",
+      "version": 3,
+      "iconURL": "icons/zh.avno1tw-v3.png",
+      "downloadURL": "sources/zh.avno1tw-v3.aix",
+      "languages": [
+        "zh"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://avno1tw.com",
       "minAppVersion": "0.7.1"
     }
   ]
